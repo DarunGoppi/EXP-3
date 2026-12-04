@@ -83,6 +83,10 @@ To control the status of the given lamp by using two-way switches.
 | 3 |ON|OFF|ON|
 | 4 |ON|ON|OFF|
 
+TABULATION:
+<img width="1280" height="700" alt="WhatsApp Image 2026-12-04 at 9 38 50 PM" src="https://github.com/user-attachments/assets/4ef02afc-2fbe-4b32-b678-56cf85be159f" />
+
+
 ## SIMULATION USING PROTEUS
 
 Build both the direct and cross connection circuits in Proteus using an AC source, two SPDT switches and a lamp. Run the simulation for each switch combination and paste screenshots showing the lamp ON and OFF states.
