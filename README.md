@@ -2,7 +2,7 @@
 
 | Name:Darun Goppi G | | Reg. No.:26018292 | |
 |---|---|---|---|
-| Date: | | Batch / Section:B.E Cse | |
+| Date:03/12/2026| | Batch / Section:26ODJ121 | |
 
 ---
 
